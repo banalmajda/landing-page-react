@@ -1,6 +1,7 @@
 import Header from "./components/sections/Header";
 import Hero from "./components/sections/Hero";
 import Clients from "./components/sections/Clients";
+import Management from "./components/sections/Management";
 
 export default function App() {
   return (
@@ -8,6 +9,7 @@ export default function App() {
       <Header />
       <Hero />
       <Clients />
+      <Management />
     </div>
   );
 }
