@@ -2,6 +2,7 @@ import Header from "./components/sections/Header";
 import Hero from "./components/sections/Hero";
 import Clients from "./components/sections/Clients";
 import Management from "./components/sections/Management";
+import CTA from "./components/sections/CTA";
 
 export default function App() {
   return (
@@ -10,6 +11,7 @@ export default function App() {
       <Hero />
       <Clients />
       <Management />
+      <CTA />
     </div>
   );
 }
