@@ -1,7 +1,9 @@
+import Header from "./components/sections/Header";
+
 export default function App() {
   return (
     <div>
-      <h1>Hello world!</h1>
+      <Header />
     </div>
   );
 }
